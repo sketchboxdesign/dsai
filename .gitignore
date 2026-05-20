@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.claude
+*.js.map
+.env
+.env.local
+manifest.json
